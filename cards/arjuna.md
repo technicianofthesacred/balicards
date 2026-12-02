@@ -22,7 +22,7 @@ To be written.
 
 ## Cultural notes and sources
 
-None yet.
+Adrian, 2026-12-02: the card is about the concept of Arjuna, looking at life through the senses with the eyes as the dominant sense, not about any one statue. A giant statue of him is only a reference.
 
 ## Open questions
 
