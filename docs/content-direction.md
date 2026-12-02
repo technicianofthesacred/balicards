@@ -4,7 +4,20 @@ What the cards are about, who they speak to, and how they sound. Every card idea
 
 ## The idea in one line
 
-**The deck shows what Balinese people see every day and what visitors notice but rarely understand.** The canang on the step, the split gate, the offering on the ground, the water temple, the directions that orient every house. Each card takes one of these familiar things and opens it up.
+**This is an oracle for deep spiritual experience and discovery that helps people relate to the island.** You draw a card and meet its energy for your own life, and in the same moment you understand Bali more deeply. Educating visitors about the culture is the point.
+
+## Two layers in every card
+
+| Layer | What it gives | Where it lives on the card |
+| --- | --- | --- |
+| **The energy** | What this card means for you today: a quality to meet, a question to sit with, a practice to try | Essence and Guidance |
+| **The teaching** | What this really is in Balinese life, told accurately and with respect | Meaning, and Cultural notes |
+
+The two layers are tied together. The energy comes from the teaching, never invented on top of it. Water purifies, so the Tirta card asks what in you needs cleansing. The split gate marks a threshold, so the Candi Bentar card asks what you are stepping into.
+
+## Where the topics come from
+
+The cards start from what Balinese people live with every day and what visitors notice but rarely understand: the canang on the ground, the split gate, the water temple, the directions that orient every house, the hero stories told in dance. These are doorways. Each card opens one into a spiritual experience and a deeper understanding of the island.
 
 ## Two readers, one card
 
@@ -21,7 +34,7 @@ A topic earns a place in the long list when it is:
 
 1. **Seen or lived.** Something a person can meet in Bali: a place, an object, a ritual, a day, a story, an idea that shapes daily life.
 2. **Drawable.** An artist can make a strong image of it.
-3. **Reflective.** It holds a lesson for a reading, without inventing one. Arjuna mastering the senses, Rwa Bhineda honouring both the good and the difficult.
+3. **Alive as an energy.** It carries a quality someone can feel and work with in a reading, drawn from what the tradition itself holds. Arjuna mastering the senses, Rwa Bhineda honouring both the good and the difficult.
 4. **Shareable.** It is appropriate to print and give to visitors. If unsure, an advisor decides.
 
 ## How a card sounds

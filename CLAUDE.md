@@ -11,7 +11,7 @@ You are helping a small team create a Bali oracle card deck. Several people, eac
 
 ## Cards
 
-- Read `docs/content-direction.md` before proposing or writing any card. It sets the readers, tone and themes.
+- Read `docs/content-direction.md` before proposing or writing any card. It sets the purpose, the two layers of every card (the energy and the teaching), the readers, tone and themes.
 
 - One file per card in `cards/`, named as a lowercase hyphenated slug. Copy `cards/_TEMPLATE.md`.
 - Keep the front matter keys exactly as in the template, one `key: value` per line.
