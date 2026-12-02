@@ -12,7 +12,7 @@ Welcome to Bali Cards. We are creating an oracle deck rooted in Bali, illustrate
 You use your own Claude account. There is nothing to share on the Claude side, because everything lives in this repository.
 
 1. In Claude, create a new project and call it "Bali Cards".
-2. Connect it to GitHub when asked, and choose the repository `adroart/balicards`.
+2. Connect it to GitHub when asked, and choose the repository `technicianofthesacred/balicards`.
 3. Paste this as your first message:
 
 > Read START-HERE.md, README.md, CONTRIBUTING.md and CLAUDE.md in this repository. Then tell me in a few sentences what the project is, what state it is in, and three useful things I could do next.
@@ -21,7 +21,7 @@ Your Claude now follows the same rules as everyone else's, so all our work fits 
 
 ## 3. Look around
 
-- **The hub website** shows all the cards, artists, tasks, stores and budget in one place. Ask Adrian for the link.
+- **The hub website** shows all the cards, artists, tasks, stores and budget in one place: https://technicianofthesacred.github.io/balicards/
 - **The card ideas** are in the `cards` folder, one file each.
 - **The to-do list** is `plan/tasks.csv`. Put your name in the `owner` column of anything you take on.
 

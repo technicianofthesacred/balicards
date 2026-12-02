@@ -4,4 +4,5 @@ Newest first. One entry per decision: date, what was decided, who agreed.
 
 | Date | Decision | Agreed by |
 | --- | --- | --- |
+| 2026-12-02 | The project's home moves to technicianofthesacred/balicards (public), with the full history of adroart/balicards. PLAN.md is the shared plan. | Adrian |
 | 2026-11-28 | GitHub holds all written material, Google Drive holds artwork and print files, and a website built from the repository is the shared visual hub. | Adrian |
