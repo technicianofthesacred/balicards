@@ -4,7 +4,7 @@ The one-time steps that only a person can do. Tick each box (change `[ ]` to `[x
 
 ## Needed now
 
-- [ ] **Check the hub website is live.** It publishes from this repository at https://technicianofthesacred.github.io/balicards/ after each change. If the page does not open, go to the repository's Settings, then Pages, and set Source to "GitHub Actions".
+- [x] **Check the hub website is live.** It publishes from this repository at https://technicianofthesacred.github.io/balicards/ after each change. If the page does not open, go to the repository's Settings, then Pages, and set Source to "GitHub Actions".
 - [ ] **Create the shared Google Drive folder** called "Bali Cards" with the subfolders listed in [docs/google-drive.md](docs/google-drive.md). Share it with the leads, then paste its link into that file.
 - [ ] **Invite the other leads** to this repository: Settings, then Collaborators, then "Add people". Then send each of them [START-HERE.md](START-HERE.md).
 - [ ] **Name the lead for each workstream** in the table in [PLAN.md](PLAN.md), and put their names in the `owner` column of `plan/tasks.csv`.
