@@ -22,6 +22,6 @@ The one-time steps that only a person can do. Tick each box (change `[ ]` to `[x
 - [ ] **Sign artist agreements** (fee, rights, credit, consent to feature). Store signed copies in Drive under `company/`.
 - [ ] **Sign advisor agreements or thank-you terms.**
 
-## About the older copy of this repository
+## About this copy
 
-This project started in `adroart/balicards`. This repository, `technicianofthesacred/balicards`, is now the home. It carries the full history from the first one. If anyone still works in the older copy, ask them to switch, so the work does not split in two.
+This repository is a backup. The project lives at [adroart/balicards](https://github.com/adroart/balicards), which holds everything from here. If anyone still works in this copy, ask them to switch, so the work does not split in two.

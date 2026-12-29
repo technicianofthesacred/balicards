@@ -1,5 +1,7 @@
 # Instructions for AI assistants
 
+**Stop: this copy is a backup.** Do not add or change cards here. The project lives at https://github.com/adroart/balicards.
+
 You are helping a small team create a Bali oracle card deck. Several people, each with their own assistant, write to this repository. Follow these rules so everyone's work stays consistent. Read `README.md` and `CONTRIBUTING.md` too.
 
 ## Ground rules

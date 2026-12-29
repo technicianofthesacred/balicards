@@ -1,5 +1,7 @@
 # Bali Cards
 
+> **This copy is a backup.** The project lives at [adroart/balicards](https://github.com/adroart/balicards). Please work there, so the cards do not split in two.
+
 An oracle card set rooted in Bali: its directions, waters, calendars, ceremonies and arts. Up to 64 cards, each illustrated by a local Balinese artist. The deck is a bridge. It helps visitors meet the culture with respect and helps Balinese people go deeper into their own heritage.
 
 This repository is the shared home for the whole project. Everything written lives here, so everyone on the team (and everyone's AI assistant) works from the same place.
