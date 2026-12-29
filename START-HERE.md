@@ -1,5 +1,7 @@
 # Start here
 
+> **This copy is a backup.** Begin at [adroart/balicards](https://github.com/adroart/balicards/blob/main/START-HERE.md) instead.
+
 Welcome to Bali Cards. We are creating an oracle deck rooted in Bali, illustrated by Balinese artists. This page gets you set up in about ten minutes.
 
 ## 1. Get access
@@ -12,7 +14,7 @@ Welcome to Bali Cards. We are creating an oracle deck rooted in Bali, illustrate
 You use your own Claude account. There is nothing to share on the Claude side, because everything lives in this repository.
 
 1. In Claude, create a new project and call it "Bali Cards".
-2. Connect it to GitHub when asked, and choose the repository `technicianofthesacred/balicards`.
+2. Connect it to GitHub when asked, and choose the repository `adroart/balicards`.
 3. Paste this as your first message:
 
 > Read START-HERE.md, README.md, CONTRIBUTING.md and CLAUDE.md in this repository. Then tell me in a few sentences what the project is, what state it is in, and three useful things I could do next.
